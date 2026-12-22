@@ -1,0 +1,4 @@
+body { background: #f8f9fa; }
+.film-affiche { height: 233px; object-fit: cover; background: #e9ecef; }
+.brand-c { color: #ffc107; }
+.nav-link.active { color: #ffc107 !important; font-weight: 600; }
